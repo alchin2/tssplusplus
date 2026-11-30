@@ -27,15 +27,7 @@ TSS++ is an open-source alternative for browsing UCSD's schedule of classes and 
 The interface takes after UCSD's retired WebReg: search on top, your schedule in
 List / Calendar / Finals / Map tabs below.
 
-![Search for Classes with the CSE 100 drawer open: sections table with Plan buttons, description, and prerequisite tree](docs/screenshots/search.png)
-
-
-<details>
-<summary>Mobile</summary>
-
-<img src="docs/screenshots/mobile.png" alt="Mobile view of the planner" width="390">
-
-</details>
+![TSS++ searching MATH 103A above a Fall 2026 weekly calendar with MATH 103A, COGS 14A, COGS 108, and COGS 118D planned, with an inset prerequisite graph for MATH 103A](docs/screenshots/desktop.webp)
 
 ## Features
 
